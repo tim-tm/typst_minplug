@@ -1,2 +1,4 @@
 plug.wasm
 plug.pdf
+.cache/
+compile_commands.json
